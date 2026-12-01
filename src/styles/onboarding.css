@@ -1,6 +1,6 @@
 /* ─── Alta de la tienda (asistente) ────────────────────────────────────────── */
 .ob { min-height: 100vh; display: flex; flex-direction: column; }
-.ob__bar { position: sticky; top: 0; z-index: 50; background: rgba(246, 244, 238, 0.95); border-bottom: 1px solid var(--line); }
+.ob__bar { position: sticky; top: 0; z-index: 50; background: rgba(244, 247, 251, 0.95); border-bottom: 1px solid var(--line); }
 .ob__bar-inner { height: 66px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .ob__who { min-width: 60px; text-align: right; }
 .ob__progress { height: 2px; background: var(--line); }

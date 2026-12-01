@@ -1,8 +1,8 @@
 /* ─── Marco de navegador / teléfono ────────────────────────────────────────── */
 .browser { background: #fff; border-radius: 18px; border: 1px solid var(--line-2); box-shadow: var(--sh-3); overflow: hidden; }
-.browser__bar { display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 14px; background: linear-gradient(#fbfaf7, #f3f1ea); border-bottom: 1px solid var(--line); }
+.browser__bar { display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 14px; background: linear-gradient(#f9fbfd, #eef2f8); border-bottom: 1px solid var(--line); }
 .browser__dots { display: flex; gap: 6px; }
-.browser__dots i { width: 10px; height: 10px; border-radius: 50%; background: #d9d5c9; }
+.browser__dots i { width: 10px; height: 10px; border-radius: 50%; background: #d3dbe7; }
 .browser__dots i:nth-child(1) { background: #f0a39a; }
 .browser__dots i:nth-child(2) { background: #f1cf8a; }
 .browser__dots i:nth-child(3) { background: #a8d8b4; }

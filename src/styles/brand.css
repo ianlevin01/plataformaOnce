@@ -3,5 +3,5 @@
 .logo-lockup { display: inline-flex; align-items: center; gap: 10px; }
 .wordmark { font-family: var(--ff-display); font-weight: 600; letter-spacing: -0.035em; line-height: 1; color: var(--ink); font-variation-settings: "opsz" 72; }
 .wordmark em { font-weight: 400; font-style: italic; color: var(--brand); margin-left: 1px; letter-spacing: -0.03em; }
-.logo-lockup--dark .wordmark { color: #f6f4ee; }
-.logo-lockup--dark .wordmark em { color: #9fd6bb; }
+.logo-lockup--dark .wordmark { color: #f4f7fb; }
+.logo-lockup--dark .wordmark em { color: #9cc3fa; }

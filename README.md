@@ -81,5 +81,5 @@ Se midió con trazas de Chrome (pintado, raster, GPU) y con latencia de interacc
 ## Notas de diseño
 
 - **Contraste**: la web de la tienda escribe en blanco sobre el color principal, así que ese color tiene que dar al menos 4,5:1 contra blanco. El editor lo mide (`readability`) y ofrece oscurecerlo (`fixForWhiteText`). Los colores del logo se extraen en el navegador (`extractPalette`).
-- **Gráficos**: una serie = un color; paleta verde/naranja validada para daltonismo (ver comentario en `charts.css`). Cada gráfico tiene su vista en tabla y se puede recorrer con el teclado.
+- **Gráficos**: una serie = un color; paleta azul/naranja validada para daltonismo (ver comentario en `charts.css`). Cada gráfico tiene su vista en tabla y se puede recorrer con el teclado.
 - **Vista previa**: `StorefrontMini` replica el encabezado, banner, buscador y tarjetas de paginaOnce con `storeTheme()`; si cambia el diseño de paginaOnce hay que actualizarla.

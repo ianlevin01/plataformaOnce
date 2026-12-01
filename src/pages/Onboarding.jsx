@@ -42,7 +42,7 @@ export default function Onboarding() {
   const [step, setStep] = useState(0);
   const [draft, setDraft] = useState({
     name: initialName, slug: slugify(initialName), logo: null, banner: null,
-    accent: "#1f6f5c", accent2: "#7bc8a4", ...pricingToDraft(defaultPricing()), published: true,
+    accent: "#1456c4", accent2: "#8ec5f7", ...pricingToDraft(defaultPricing()), published: true,
   });
   const [slugTouched, setSlugTouched] = useState(false);
   const [colorsTouched, setColorsTouched] = useState(false);

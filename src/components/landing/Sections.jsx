@@ -130,10 +130,10 @@ function BentoChart() {
   return (
     <svg className="bento__visual bento__visual--chart" viewBox="0 0 220 80" preserveAspectRatio="none" aria-hidden="true">
       <defs>
-        <linearGradient id="bc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#14614b" stopOpacity=".35" /><stop offset="1" stopColor="#14614b" stopOpacity="0" /></linearGradient>
+        <linearGradient id="bc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2468d8" stopOpacity=".35" /><stop offset="1" stopColor="#2468d8" stopOpacity="0" /></linearGradient>
       </defs>
       <path d="M0 62 C20 58 30 48 50 50 S85 62 105 40 S150 26 170 30 S205 12 220 8 V80 H0Z" fill="url(#bc)" />
-      <path d="M0 62 C20 58 30 48 50 50 S85 62 105 40 S150 26 170 30 S205 12 220 8" fill="none" stroke="#14614b" strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M0 62 C20 58 30 48 50 50 S85 62 105 40 S150 26 170 30 S205 12 220 8" fill="none" stroke="#2468d8" strokeWidth="2.2" strokeLinecap="round" />
       <circle cx="220" cy="8" r="3.6" fill="#ff7a4d" />
     </svg>
   );
